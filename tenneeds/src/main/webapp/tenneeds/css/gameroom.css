@@ -1,0 +1,134 @@
+@charset "UTF-8";
+*{
+   font-family: 'TheJamsil5Bold';
+}
+.gameback{
+   background-color: #E6D9CF;
+}
+/* 게임방제목 */
+.gametitle_box{
+   display: flex;
+    flex-direction: row;
+    justify-content: center;
+    border-bottom: 1px solid black;
+
+    padding: 10px ;
+    color : #333333;
+}
+.gtitle{
+   margin-left: 40px;
+   margin-bottom : 10px;
+}
+.gomain{
+   background-color: #648977;
+   border: none;
+   border-radius: 5px;
+   padding: 5px 5px;
+   margin : 10px 10px;
+   color : white;
+   font-size : 12px;
+   text-align: left;
+}
+.gamebox{
+   display: flex; justify-content: center;
+   width: 100%; height: 100%
+}
+
+/* 왼쪽구역 */
+.game_leftbox{
+   width: 50%; height: 100%;
+   border-right: 1px solid #e8e8e8;
+}
+.game_userbox{
+   display: flex;
+    justify-content: space-evenly;
+}
+#game_user{
+   /* border: 1px solid #DBC8B9; */
+   border-radius: 5px;
+   padding: 15px 20px;
+   color : #333333;
+}
+#profile {
+    width: 70px;
+    height: 70px;
+    border: solid 1px #e8e8e8;
+    border-radius: 50%;
+}
+#mid{
+   margin-top: 10px;
+   text-align: center;
+}
+.geme_chat{
+   width:70%; height : 300px;
+   background-color: white;
+   margin: 10px auto;
+   padding : 10px 10px;
+   font-size: 12px;
+   color : #333333;
+   overflow-y: scroll;
+}
+.geme_chatbox{
+   width:70%; 
+   margin: 0 auto;
+}
+/*스크롤숨기기*/
+.geme_chat::-webkit-scrollbar  {
+    display: none; /* 크롬, 사파리, 오페라, 엣지 */
+}
+.alarmBox{  text-align: center; margin: 2% 0; }
+.sendWrap{ display: flex; justify-content: flex-end; align-items: flex-end; }    
+.sDate{ margin-right: 1%; font-size: 10px; }
+.sContent{ 
+	max-width: 70%; word-break: break-all; 
+	padding: 2%  2%;	background-color: #E6D9CF;  
+	margin: 1% 0;
+}
+.receiveWrap{ display: flex; align-items: flex-end; }
+.rBox{ width: 89%; }
+.rImgBox{ width: 10%; }
+.rImg{ width: 100%; }
+.rContentDateBox{ display: flex;	align-items: flex-end; }
+.rContent{ 
+	margin: 1% 1%; max-width: 70%; word-break: break-all;  
+	padding: 2%  2%;	background-color: #648977;  
+	margin: 1% 0;
+}
+.rDate{ font-size: 10px; } 
+.geme_chatbox input{
+   width: 80%;
+   padding: 5px 10px;
+}
+.gamebtn{
+   background-color: #648977;
+   border: none;
+   border-radius: 5px;
+   padding: 10px 15px;
+   margin-left: 20px;
+   color : white;
+}
+/* 오른쪽구역 */
+
+.game_rightbox{
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+    padding-top: 100px;
+}
+.right_title{
+   color : #333333;
+}
+.ex_img{
+   width : 50%; height : 50%;
+   border :  1px solid #E6D9CF;
+   margin: 10px 0px;
+}
+.startbtn{
+   width: 60%;
+   margin-top : 50px;
+   margin-bottom : 20px;
+}
